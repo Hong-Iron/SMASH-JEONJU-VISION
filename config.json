@@ -1,0 +1,90 @@
+{
+  "code": "JEONJU-VISION",
+  "title": "SMASH JEONJU VISION",
+  "school": "전주비전대",
+  "fullName": "전주비전대학교",
+  "campusName": "전주비전대학교",
+  "tagline": "전주비전대를 부셔 (시험기간 스트레스 해소)",
+  "description": "전주비전대학교를 3D로 부수고 지구 중심까지 파 내려가는 스트레스 해소 게임",
+  "ogAlt": "폭탄이 터지며 무너지는 전주비전대학교 3D 화면과 SMASH JEONJU VISION 제목",
+  "url": "https://smash-univ.app/SMASH-JEONJU-VISION/",
+  "antipode": "우루과이 앞바다(남대서양)",
+  "osm": {
+    "type": "way",
+    "id": 541271702
+  },
+  "styles": {},
+  "supportKakao": "https://qr.kakaopay.com/FKcOJKyOy1f405462",
+  "supportToss": "supertoss://send?amount=1000&bank=%ED%86%A0%EC%8A%A4%EB%B1%85%ED%81%AC&accountNo=100123297463&origin=qr",
+  "hub": "https://smash-univ.app/",
+  "kakaoKey": "ff20552a5a51bc1fe0e0ecdecd217f35",
+  "goatcounter": "https://sassafras.goatcounter.com/count",
+  "supabaseUrl": "https://smash-rank.smash-rank.workers.dev",
+  "supabaseKey": "sb_publishable_9RcuLHwCWIpdzjqDvXMtIA_kicFhQ8g",
+  "exclude": [
+    {
+      "at": [
+        35.8117741,
+        127.0864295
+      ],
+      "n": "",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    },
+    {
+      "at": [
+        35.8093671,
+        127.0885604
+      ],
+      "n": "",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    },
+    {
+      "at": [
+        35.8093606,
+        127.0869757
+      ],
+      "n": "",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    },
+    {
+      "at": [
+        35.8092854,
+        127.0887799
+      ],
+      "n": "기자재창고",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    },
+    {
+      "at": [
+        35.8111241,
+        127.0935332
+      ],
+      "n": "3동",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    },
+    {
+      "at": [
+        35.8104559,
+        127.0934112
+      ],
+      "n": "2동",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    },
+    {
+      "at": [
+        35.8104665,
+        127.0928834
+      ],
+      "n": "1동",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    },
+    {
+      "at": [
+        35.8092783,
+        127.0874151
+      ],
+      "n": "대학본관",
+      "why": "학교 건물 아님 — 캠퍼스 경계 밖 다른 시설"
+    }
+  ]
+}
